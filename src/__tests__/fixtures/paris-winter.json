@@ -1,0 +1,291 @@
+{
+  "request": {
+    "geonameid": 2988507,
+    "israel": false,
+    "start": "2026-12-03",
+    "end": "2027-02-15",
+    "candleMinutes": null,
+    "havdalah": {
+      "mode": "nightfall",
+      "minutes": 50
+    }
+  },
+  "response": {
+    "title": "Hebcal Paris 2026-2027",
+    "date": "2026-12-14T15:34:07.247Z",
+    "version": "v1.35.0",
+    "location": {
+      "title": "Paris, Ile-de-France, France",
+      "city": "Paris",
+      "tzid": "Europe/Paris",
+      "latitude": 48.85341,
+      "longitude": 2.3488,
+      "cc": "FR",
+      "country": "France",
+      "elevation": 42,
+      "admin1": "Ile-de-France",
+      "asciiname": "Paris",
+      "geo": "geoname",
+      "geonameid": 2988507
+    },
+    "range": {
+      "start": "2026-12-04",
+      "end": "2027-02-13"
+    },
+    "items": [
+      {
+        "title": "Candle lighting: 16:37",
+        "date": "2026-12-04T16:37:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Vayeshev"
+      },
+      {
+        "title": "Parashat Vayeshev",
+        "date": "2026-12-05",
+        "hdate": "25 Kislev 5787",
+        "category": "parashat",
+        "hebrew": "פרשת וישב",
+        "link": "https://hebcal.com/s/5787/9?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 17:48",
+        "date": "2026-12-05T17:48:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 16:35",
+        "date": "2026-12-11T16:35:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Miketz"
+      },
+      {
+        "title": "Parashat Miketz",
+        "date": "2026-12-12",
+        "hdate": "2 Tevet 5787",
+        "category": "parashat",
+        "hebrew": "פרשת מקץ",
+        "link": "https://hebcal.com/s/5787/10?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 17:48",
+        "date": "2026-12-12T17:48:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 16:36",
+        "date": "2026-12-18T16:36:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Vayigash"
+      },
+      {
+        "title": "Parashat Vayigash",
+        "date": "2026-12-19",
+        "hdate": "9 Tevet 5787",
+        "category": "parashat",
+        "hebrew": "פרשת ויגש",
+        "link": "https://hebcal.com/s/5787/11?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 17:50",
+        "date": "2026-12-19T17:50:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 16:40",
+        "date": "2026-12-25T16:40:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Vayechi"
+      },
+      {
+        "title": "Parashat Vayechi",
+        "date": "2026-12-26",
+        "hdate": "16 Tevet 5787",
+        "category": "parashat",
+        "hebrew": "פרשת ויחי",
+        "link": "https://hebcal.com/s/5787/12?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 17:54",
+        "date": "2026-12-26T17:54:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 16:46",
+        "date": "2027-01-01T16:46:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Shemot"
+      },
+      {
+        "title": "Parashat Shemot",
+        "date": "2027-01-02",
+        "hdate": "23 Tevet 5787",
+        "category": "parashat",
+        "hebrew": "פרשת שמות",
+        "link": "https://hebcal.com/s/5787/13?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 17:59",
+        "date": "2027-01-02T17:59:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 16:54",
+        "date": "2027-01-08T16:54:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Vaera"
+      },
+      {
+        "title": "Parashat Vaera",
+        "date": "2027-01-09",
+        "hdate": "1 Sh'vat 5787",
+        "category": "parashat",
+        "hebrew": "פרשת וארא",
+        "link": "https://hebcal.com/s/5787/14?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 18:07",
+        "date": "2027-01-09T18:07:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 17:03",
+        "date": "2027-01-15T17:03:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Bo"
+      },
+      {
+        "title": "Parashat Bo",
+        "date": "2027-01-16",
+        "hdate": "8 Sh'vat 5787",
+        "category": "parashat",
+        "hebrew": "פרשת בא",
+        "link": "https://hebcal.com/s/5787/15?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 18:15",
+        "date": "2027-01-16T18:15:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 17:13",
+        "date": "2027-01-22T17:13:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Beshalach"
+      },
+      {
+        "title": "Parashat Beshalach",
+        "date": "2027-01-23",
+        "hdate": "15 Sh'vat 5787",
+        "category": "parashat",
+        "hebrew": "פרשת בשלח",
+        "link": "https://hebcal.com/s/5787/16?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 18:25",
+        "date": "2027-01-23T18:25:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 17:24",
+        "date": "2027-01-29T17:24:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Yitro"
+      },
+      {
+        "title": "Parashat Yitro",
+        "date": "2027-01-30",
+        "hdate": "22 Sh'vat 5787",
+        "category": "parashat",
+        "hebrew": "פרשת יתרו",
+        "link": "https://hebcal.com/s/5787/17?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 18:35",
+        "date": "2027-01-30T18:35:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 17:36",
+        "date": "2027-02-05T17:36:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Mishpatim"
+      },
+      {
+        "title": "Parashat Mishpatim",
+        "date": "2027-02-06",
+        "hdate": "29 Sh'vat 5787",
+        "category": "parashat",
+        "hebrew": "פרשת משפטים",
+        "link": "https://hebcal.com/s/5787/18?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 18:45",
+        "date": "2027-02-06T18:45:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 17:47",
+        "date": "2027-02-12T17:47:00+01:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Terumah"
+      },
+      {
+        "title": "Parashat Terumah",
+        "date": "2027-02-13",
+        "hdate": "6 Adar I 5787",
+        "category": "parashat",
+        "hebrew": "פרשת תרומה",
+        "link": "https://hebcal.com/s/5787/19?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 18:56",
+        "date": "2027-02-13T18:56:00+01:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "request": {
+    "geonameid": 5128581,
+    "israel": false,
+    "start": "2027-03-10",
+    "end": "2027-04-05",
+    "candleMinutes": null,
+    "havdalah": {
+      "mode": "nightfall",
+      "minutes": 50
+    }
+  },
+  "response": {
+    "title": "Hebcal New York City 2027",
+    "date": "2026-12-14T15:34:07.461Z",
+    "version": "v1.35.0",
+    "location": {
+      "title": "New York City, New York, USA",
+      "city": "New York City",
+      "tzid": "America/New_York",
+      "latitude": 40.71427,
+      "longitude": -74.00597,
+      "cc": "US",
+      "country": "United States",
+      "elevation": 57,
+      "admin1": "New York",
+      "asciiname": "New York City",
+      "geo": "geoname",
+      "geonameid": 5128581
+    },
+    "range": {
+      "start": "2027-03-12",
+      "end": "2027-04-03"
+    },
+    "items": [
+      {
+        "title": "Candle lighting: 5:41pm",
+        "date": "2027-03-12T17:41:00-05:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Pekudei"
+      },
+      {
+        "title": "Parashat Pekudei",
+        "date": "2027-03-13",
+        "hdate": "4 Adar II 5787",
+        "category": "parashat",
+        "hebrew": "פרשת פקודי",
+        "link": "https://hebcal.com/s/5787/23?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 6:41pm",
+        "date": "2027-03-13T18:41:00-05:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 6:48pm",
+        "date": "2027-03-19T18:48:00-04:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Vayikra"
+      },
+      {
+        "title": "Parashat Vayikra",
+        "date": "2027-03-20",
+        "hdate": "11 Adar II 5787",
+        "category": "parashat",
+        "hebrew": "פרשת ויקרא",
+        "link": "https://hebcal.com/s/5787/24?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 7:49pm",
+        "date": "2027-03-20T19:49:00-04:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 6:56pm",
+        "date": "2027-03-26T18:56:00-04:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Tzav"
+      },
+      {
+        "title": "Parashat Tzav",
+        "date": "2027-03-27",
+        "hdate": "18 Adar II 5787",
+        "category": "parashat",
+        "hebrew": "פרשת צו",
+        "link": "https://hebcal.com/s/5787/25?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 7:56pm",
+        "date": "2027-03-27T19:56:00-04:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 7:03pm",
+        "date": "2027-04-02T19:03:00-04:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Shmini"
+      },
+      {
+        "title": "Parashat Shmini",
+        "date": "2027-04-03",
+        "hdate": "25 Adar II 5787",
+        "category": "parashat",
+        "hebrew": "פרשת שמיני",
+        "link": "https://hebcal.com/s/5787/26?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 8:04pm",
+        "date": "2027-04-03T20:04:00-04:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      }
+    ]
+  }
+}

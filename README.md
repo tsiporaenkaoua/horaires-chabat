@@ -18,3 +18,6 @@ If you are developing a production application, we recommend using TypeScript wi
 
 #A ajouter 
 Jewish holidays and candle-lighting times are provided by Hebcal.com with a CC BY 4.0 International License.
+
+V2 : activer maj=on, afficher le nom des fêtes, gérer les Shabbatot collés à une fête.
+

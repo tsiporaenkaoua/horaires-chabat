@@ -1,0 +1,100 @@
+{
+  "request": {
+    "geonameid": 2988507,
+    "israel": false,
+    "start": "2027-04-15",
+    "end": "2027-04-30",
+    "candleMinutes": null,
+    "havdalah": {
+      "mode": "nightfall",
+      "minutes": 50
+    }
+  },
+  "response": {
+    "title": "Hebcal Paris April 2027",
+    "date": "2026-12-14T15:34:07.559Z",
+    "version": "v1.35.0",
+    "location": {
+      "title": "Paris, Ile-de-France, France",
+      "city": "Paris",
+      "tzid": "Europe/Paris",
+      "latitude": 48.85341,
+      "longitude": 2.3488,
+      "cc": "FR",
+      "country": "France",
+      "elevation": 42,
+      "admin1": "Ile-de-France",
+      "asciiname": "Paris",
+      "geo": "geoname",
+      "geonameid": 2988507
+    },
+    "range": {
+      "start": "2027-04-16",
+      "end": "2027-04-30"
+    },
+    "items": [
+      {
+        "title": "Candle lighting: 20:25",
+        "date": "2027-04-16T20:25:00+02:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Metzora"
+      },
+      {
+        "title": "Parashat Metzora",
+        "date": "2027-04-17",
+        "hdate": "10 Nisan 5787",
+        "category": "parashat",
+        "hebrew": "פרשת מצרע",
+        "link": "https://hebcal.com/s/5787/28?us=js&um=api"
+      },
+      {
+        "title": "Havdalah: 21:35",
+        "date": "2027-04-17T21:35:00+02:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Finish eating chametz",
+        "date": "2027-04-21T11:30:00+02:00",
+        "category": "zmanim",
+        "subcat": "achilasChametz",
+        "hebrew": "סוף זמן אכילת חמץ",
+        "memo": "Latest time of day to eat chametz on the day before Pesach"
+      },
+      {
+        "title": "Biur Chametz",
+        "date": "2027-04-21T12:40:00+02:00",
+        "category": "zmanim",
+        "subcat": "biurChametz",
+        "hebrew": "בעור חמץ",
+        "memo": "Latest time of day to sell and burn chametz before Pesach"
+      },
+      {
+        "title": "Candle lighting: 20:35",
+        "date": "2027-04-23T20:35:00+02:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Pesach Shabbat Chol ha-Moed"
+      },
+      {
+        "title": "Havdalah: 21:47",
+        "date": "2027-04-24T21:47:00+02:00",
+        "category": "havdalah",
+        "title_orig": "Havdalah",
+        "hebrew": "הבדלה"
+      },
+      {
+        "title": "Candle lighting: 20:46",
+        "date": "2027-04-30T20:46:00+02:00",
+        "category": "candles",
+        "title_orig": "Candle lighting",
+        "hebrew": "הדלקת נרות",
+        "memo": "Parashat Achrei Mot"
+      }
+    ]
+  }
+}
