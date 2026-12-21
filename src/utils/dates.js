@@ -16,7 +16,7 @@ export function isSaturday(ymd) {
   return toUtcDate(ymd).getUTCDay() === 6
 }
 
-// Affiche "samedi 5 décembre"
+// Affiche  le forlat "samedi 5 décembre"
 export function formatDate(ymd, locale = "fr-FR") {
   return new Intl.DateTimeFormat(locale, {
     weekday: "long",
@@ -24,4 +24,27 @@ export function formatDate(ymd, locale = "fr-FR") {
     month: "long",
     timeZone: "UTC",
   }).format(toUtcDate(ymd))
+}
+
+// Date locale de la ville, lue directement dans la chaîne 
+export function getLocalDate(iso) {
+  return iso.slice(0, 10)
+}
+
+// Heure affichée dans le fuseau de la VILLE, pas celui de l'ordinateur
+export function formatTime(iso, tzid, locale = "fr-FR") {
+  return new Intl.DateTimeFormat(locale, {
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+    timeZone: tzid,
+  }).format(new Date(iso))
+}
+
+// "Aujourd'hui" chez l'utilisateur, au format "AAAA-MM-JJ"
+export function todayYmd(now = new Date()) {
+  const year = now.getFullYear()
+  const month = String(now.getMonth() + 1).padStart(2, "0")
+  const day = String(now.getDate()).padStart(2, "0")
+  return `${year}-${month}-${day}`
 }
